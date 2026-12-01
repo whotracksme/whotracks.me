@@ -31,6 +31,10 @@ jobs:
         run: |
           aws --no-sign-request s3 cp --recursive s3://data.whotracks.me/2017-06 2017-06
           aws --no-sign-request s3 cp --recursive s3://data.whotracks.me/2021-06 2021-06
+          # Also fetch the latest month: tests compare the newest dataset against the current tracker DB
+          latest_month=$(aws --no-sign-request s3 ls s3://data.whotracks.me/ | awk '/PRE/ {print $2}' | tr -d '/' | grep -E '^[0-9]{4}-[0-9]{2}$' | sort | tail -1)
+          echo "Latest month: $latest_month"
+          aws --no-sign-request s3 cp --recursive s3://data.whotracks.me/$latest_month $latest_month
         working-directory: whotracksme/data/assets
         env:
           AWS_DEFAULT_REGION: us-east-1
