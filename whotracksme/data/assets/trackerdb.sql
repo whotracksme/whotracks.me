@@ -1,4 +1,4 @@
--- Generated from https://github.com/ghostery/trackerdb/releases/download/202611051510/trackerdb.db
+-- Generated from https://github.com/ghostery/trackerdb/releases/download/202611302205/trackerdb.db
 PRAGMA foreign_keys=OFF;
 BEGIN TRANSACTION;
 CREATE TABLE categories(
@@ -422,6 +422,7 @@ INSERT INTO companies VALUES('bannersnack','Bannersnack','"Based on the latest t
 INSERT INTO companies VALUES('barilliance','Barilliance','Barilliance is a provider of an e-commerce platform for online retailers to increase sales and conversion rates. Their solutions provide visitors with a personalized shopping experience through various methods including targeted ad serving and customized product packages.','https://www.barilliance.com/privacy-policy','https://www.barilliance.com/','1209','IL','support@barilliance.com',NULL);
 INSERT INTO companies VALUES('barometer','Barometer','"The easiest way to add a stylish feedback form to your website."',NULL,'http://getbarometer.com/','2872',NULL,NULL,NULL);
 INSERT INTO companies VALUES('batanga_network','Batanga Network','Batanga is an advertising network focused on connecting brands in the U.S.  Hispanic market. Their technology enables advertisers to target the audience based upon behavior, demography, and geography. In addition, the company offers publishers a suite of advertisers in a range of categories including telecommunication, automotive, packaged goods, spirits, and retail.','http://batangamedia.com/privacy-policy/','https://www.batanganetwork.com/','801','US','privacy@batanga.com',NULL);
+INSERT INTO companies VALUES('batch','Batch','Batch is a French customer engagement platform (CEP) for CRM teams. It enables marketers to personalize, predict and automate email, SMS and push notification campaigns from one platform. The Batch Web SDK embedded on websites collects user and browsing data for audience segmentation and powers web push notifications.','https://batch.com/privacy-policy','https://batch.com/','','FR','support@batch.com',NULL);
 INSERT INTO companies VALUES('bauer_media','Bauer Media','"Bauer Media is a division of the Bauer Media Group, Europe’s largest privately owned publishing Group. The Group is a worldwide media empire offering over 300 magazines in 15 countries, as well as online, TV and radio stations."','https://www.bauermedia.com/datenschutz/','http://www.bauermedia.com','2001',NULL,NULL,NULL);
 INSERT INTO companies VALUES('baycloud','Baycloud Systems','Baycloud Systems develops scalable cloud based security and monitoring systems. It’s first product is a web service that lets parents see in real time what their kids are doing on-line.  Baycloud System''s technology CookieQ, is a web application that delivers a Cookie Consent button to any web page. This lets visitors opt in to or opt out of cookies from your web site. It remembers your visitor’s cookie consent status between visits and removes cookies from their browser unless they have opted in.','https://cookieq.eu/privacy','https://cookieq.eu/','1350','GB','support@baycloud.com',NULL);
 INSERT INTO companies VALUES('baynote','Baynote','Baynote is a software company offering web search recommendation Software as a Service (SaaS) products. They use "Wisdom of Invisible Crowds" technology to serve a website''s audience with products and content relevant to their preferences. Baynote aggregates data on users'' behavior to guide like-minded visitors to the pages of the site that are most appropriate.','http://www.baynote.com/baynote-services-privacy-policy/','http://www.baynote.com/','24','US','support@baynote.com',NULL);
@@ -751,6 +752,7 @@ INSERT INTO companies VALUES('datacoral','Datacoral','We are Datacoral, an Amazo
 INSERT INTO companies VALUES('datacrushers','Datacrushers','"The most powerful and easy-to-use Cart Abandonment tool around."','https://app.abandonaid.com/Privacy%20Policy.html','https://www.datacrushers.com/','3489',NULL,'help@AbandonAid.com',NULL);
 INSERT INTO companies VALUES('datadog','Datadog','Datadog offers a range of monitoring services to support engineering teams in effectively managing their cloud or hybrid environments. These services include Infrastructure Monitoring, Network Performance Monitoring, Network Device Monitoring, Serverless Monitoring, and Cloud Cost Management to help businesses maintain the reliability, performance, and cost-effectiveness of their infrastructure and applications.','https://www.datadoghq.com/legal/privacy/','https://www.datadoghq.com/','','US','privacy@datadoghq.com',NULL);
 INSERT INTO companies VALUES('datadome','DataDome','"DataDome is a global cybersecurity company, specialized in protecting and accelerating digital businesses. Thanks to its AI powered bot management solution, DataDome enables businesses to:. Improve performance, burdened by intensive scraping. Protect user data from hackers. Make better marketing and business decisions"','https://datadome.co/fr/mentions-legales/','https://datadome.co/','5226',NULL,NULL,NULL);
+INSERT INTO companies VALUES('datagrail','DataGrail','DataGrail, Inc. is an American privacy software company based in San Francisco, California. Its platform covers data discovery and mapping, data subject request (DSR) management with hosted privacy portals, consent management (DataGrail Consent, an IAB TCF-compliant CMP), and privacy risk assessment.','https://www.datagrail.io/privacy-policy/','https://www.datagrail.io/','','US','privacy@datagrail.io',NULL);
 INSERT INTO companies VALUES('datalicious','Datalicious','Datalicious is a full-service analytics agency and technology firm, providing the tools and insights to help companies achieve more effective marketing outcomes. From its origins as a specialist consultancy based in Sydney, Australia, the company attracted investment from the Veda-Equifax Company and has grown to become an innovative software development company that now help many blue-chip clients across Europe and South East Asia to think outside the box and achieve data driven marketing best practice. Datalicious products include the SuperTag tag manager, DataExchange user ID management tool and OptimaHub cross-channel marketing analytics platform. Datalicious is also one of the biggest Google Analytics Premium resellers in South East Asia.','http://www.datalicious.com/privacy-policy/','http://www.datalicious.com/','3231',NULL,'insights@datalicious.com',NULL);
 INSERT INTO companies VALUES('datamind','DataMind','"DataMind - a technology platform that enables centralized buying advertising on RTB-technology. CPC platform provides algorithmic optimization, taking risks with the advertiser."Translated by Google Translate',NULL,'http://datamind.ru/','3164',NULL,NULL,NULL);
 INSERT INTO companies VALUES('datarize','Datarize','Datarize helps websites to integrate analysis with first party data by working as a customer management platform.','https://datarize.ai/_next/static/Datarize_Privacy_Policy_EN.pdf','https://datarize.ai/en','','KR','help@datarize.ai',NULL);
@@ -930,6 +932,7 @@ INSERT INTO companies VALUES('extreme_digital','Extreme Digital','Extreme Digita
 INSERT INTO companies VALUES('eyenewton','EyeNewton','End-to-end analytics, call tracking and callback. Simple advertising management and the most convenient interface - within 24 hours you will receive the cost of leads.','https://eyenewton.ru/docs/privacy_policy.pdf','https://eyenewton.ru/','4980','RU',NULL,NULL);
 INSERT INTO companies VALUES('eyeota','Eyeota','Eyeota is an audience technology platform. We and our partners collect and use data to ensure that the advertising you see is relevant. Our technology uses pseudonymous data to map information and devices together so we can create a broad picture of groups of individuals and their preferences. Data is collected from a variety of online sources, such as website publishers, and also offline data sources such as market research companies.','https://www.eyeota.com/privacy-center','https://www.eyeota.com/','1727','SG','privacy@eyeota.com',NULL);
 INSERT INTO companies VALUES('eyeview','Eyeview','Eyeview develops technology solutions that enable advertisers and agencies to create and target personalized video ads. We have both a passion for online video advertising and a vision for what it can be in the digital age. We aspire to bring the most comprehensive, advanced video advertising technology solution to the market.Our technology enhances brand quality video ads by adding dynamic compositions that are updated and targeted in real-time. With Eyeview’s technology, advertisers provide a more personal, relevant, local and brand effective video experience','http://www.eyeviewdigital.com/privacy-policy/','http://www.eyeviewdigital.com/','1288','US','privacy@eyeviewdigital.com',NULL);
+INSERT INTO companies VALUES('ezoic','Ezoic','Ezoic Inc. is a US-based advertising technology company providing ad monetization, site-speed optimization and a consent management platform (GateKeeper) to publishers.','https://www.ezoic.com/privacy-policy/','https://www.ezoic.com/','','US','privacy@ezoic.com',NULL);
 INSERT INTO companies VALUES('f5','F5','F5, Inc. is an American technology company specializing in application security, multi-cloud management, online fraud prevention, application delivery networking (ADN), application availability and performance, and network security, access, and authorization.','https://www.f5.com/company/policies/privacy-notice','https://www.f5.com/','','US','f5.dpo@fieldfisher.com',NULL);
 INSERT INTO companies VALUES('facebook','Meta','Meta Platforms, Inc., doing business as Meta, is an American multinational technology conglomerate based in Menlo Park, California. The company owns and operates Facebook, Instagram, WhatsApp, and other products and services, including Meta AI. The company rebranded from Facebook, Inc. in 2021.','https://about.meta.com/actions/protecting-privacy-and-security/','https://www.meta.com/','249','US','https://www.facebook.com/help/contact/540977946302970',NULL);
 INSERT INTO companies VALUES('faktor.io','Faktor B.V.','The Enterprise Platform for Privacy and Consent Management','https://faktor.io/privacy-notice/','https://faktor.io/','5337','NL','privacy@faktor.io',NULL);
@@ -1315,6 +1318,7 @@ INSERT INTO companies VALUES('kliksaya','KlikSaya','"KlikSaya.Com online adverti
 INSERT INTO companies VALUES('kloudend','Kloudend','Kloudend, Inc. is the company behind ipapi.co, a leading IP intelligence service. It provides API-based IP geolocation, network data, and security services','https://ipapi.co/privacy/','https://ipapi.co/','','US','privacy@kloudend.com',NULL);
 INSERT INTO companies VALUES('knoopstat','Knoopstat','"Met website statistieken van KnoopStat is het mogelijk om betrouwbaar en ''realtime'' een beeld te krijgen van het bezoekersgedrag op uw homepage of website, ongeacht het aantal pagina''s."',NULL,'http://www.knoopstat.nl','3725',NULL,NULL,NULL);
 INSERT INTO companies VALUES('knotch','Knotch','From a single click we give you every data point you need in a clear, actionable & insightful live dashboard and reports.','https://www.knotch.it/about/privacy','http://knotch.it','4114',NULL,'privacy@knotch.com',NULL);
+INSERT INTO companies VALUES('kogenta','Kogenta','Kogenta is a location and movement data analytics company with offices in London and Oslo. It sells location data layers and audiences to advertising agencies, retailers and transport authorities. Its Kettle SDK (formerly PinchSDK and Pure SDK) is embedded in mobile apps and collects precise location, activity and Bluetooth beacon data. Its privacy policy says Kogenta acts as a GDPR processor on behalf of the app owner, based on the end user''s consent, and that only aggregated, anonymised insights are shared with market participants. Data from several Kogenta-enabled apps on one device may be combined with separate consent.','https://www.kogenta.com/privacy-policy/','https://www.kogenta.com/','','GB','privacy@kogenta.com',NULL);
 INSERT INTO companies VALUES('komli','Komli','Komli Media (A unit of SVG Media Group) is now India’s leading Digital Marketing Platform Company which offers a wide range of digital solutions across Mobile, Display, Video and Social. Komli uses next generation platforms that leverage the power of programmatic buying to make advertising across it''s solutions more simpler, efficient and transparent.','http://www.komli.com/index.html','http://www.komli.com/index.html','1722','US',NULL,NULL);
 INSERT INTO companies VALUES('komoona','Komoona','"Our mission is to bring true monetization and optimization abilities to the long tail and maximize publisher’s income. With billions of impressions being served through our system, we are able to offer sites of all caliber services that are usually only available for top brand publishers."',NULL,'http://www.komoona.com/#home','1865','US','support@komoona.com',NULL);
 INSERT INTO companies VALUES('kontext','Kontext',NULL,'http://www.kontextr.com/datenschutzerklaerung/','https://www.kontextr.com/','4743',NULL,NULL,NULL);
@@ -2204,6 +2208,7 @@ INSERT INTO companies VALUES('squares','Squares','"Squares is a web based platfo
 INSERT INTO companies VALUES('squarespace','Squarespace','Squarespace is an all-in-one platform that provides website building, e-commerce, domain registration, hosting, and marketing tools for individuals and businesses. Its core mission is to empower entrepreneurs to build their online brand presence with a design-focused and user-friendly platform.','https://www.squarespace.com/privacy/','https://www.squarespace.com/','','US','privacy@squarespace.com',NULL);
 INSERT INTO companies VALUES('stackadapt','StackAdapt','StackAdapt is a multi-channel programmatic advertising platform, offering native, display, video, CTV and audio ad buying.','https://www.stackadapt.com/privacy','https://www.stackadapt.com/','3952','CA','support@stackadapt.com',NULL);
 INSERT INTO companies VALUES('stape','Stape','Stape.io is a SaaS platform that provides streamlined server-side hosting for Google Tag Manager and other marketing APIs. It helps businesses bypass ad-blockers, increase web page speeds, and recover lost conversion data without requiring complex technical configurations.','https://stape.io/privacy-notice','https://stape.io/','','US','privacy@stape.io',NULL);
+INSERT INTO companies VALUES('start_io','Start.io','Start.io (formerly StartApp) is a mobile advertising and data company. It was launched in 2010 and has offices in New York, Tel Aviv and other locations. Its SDK is embedded in mobile apps to serve ads. It collects the advertising ID, IP address, last known location, name of the app, a query of installed apps, carrier, network connection and Wi-Fi data, and it may sell, license or share this data with advertisers and data partners.','https://www.start.io/policy/privacy-policy/','https://www.start.io/','','US','privacy@start.io',unistr('Country is not 100 % clear. In a Bloomberg article, it is referred to as an Israeli startup; but the legal entity seems to be in the US:\u000aStart.io Inc., 584 Broadway St., New York, NY 10012 (end user privacy policy, last update July 1, 2025).\u000a\u000aData partners list: https://www.start.io/startio-data-partners-list'));
 INSERT INTO companies VALUES('startpage','StartPage',NULL,NULL,'https://www.startpage.com/','5398',NULL,NULL,NULL);
 INSERT INTO companies VALUES('stat24','stat24','"Stat24 statistics are an entirely professional tool, which provides reliable data concerning popularity and usefulness of the website."','http://www.stat24.com/About_Us__Privacy_Policy,6662/index.html','http://www.stat24.com/en/','1519','PL','kontakt@stat24.com',NULL);
 INSERT INTO companies VALUES('stat4u','stat4u','stat4u is a web analytics platform that provides website owners insights into their audiences.','http://stat.4u.pl/polityka.html','http://www.stat.4u.pl/index.html','380','PL','stat@4u.pl',NULL);
@@ -3493,6 +3498,7 @@ INSERT INTO tracker_domains VALUES('barilliance','dn3y71tq7jf07.cloudfront.net',
 INSERT INTO tracker_domains VALUES('barometer','getbarometer.s3.amazonaws.com',NULL);
 INSERT INTO tracker_domains VALUES('basilic.io','basilic.io',NULL);
 INSERT INTO tracker_domains VALUES('batanga_network','batanga.com',NULL);
+INSERT INTO tracker_domains VALUES('batch','batch.com',NULL);
 INSERT INTO tracker_domains VALUES('batch_media','t4ft.de',NULL);
 INSERT INTO tracker_domains VALUES('bauer_media','bauernative.com',NULL);
 INSERT INTO tracker_domains VALUES('baur.de','baur.de',NULL);
@@ -4126,6 +4132,7 @@ INSERT INTO tracker_domains VALUES('datadog','browser-intake-datadoghq.eu',NULL)
 INSERT INTO tracker_domains VALUES('datadog','browser-intake-ddog-gov.com',NULL);
 INSERT INTO tracker_domains VALUES('datadog','browser-intake-ap1-datadoghq.com',NULL);
 INSERT INTO tracker_domains VALUES('datadome','datadome.co',NULL);
+INSERT INTO tracker_domains VALUES('datagrail','datagrail.io',NULL);
 INSERT INTO tracker_domains VALUES('datalicious_datacollector','optimahub.com',NULL);
 INSERT INTO tracker_domains VALUES('datalicious_supertag','supert.ag',NULL);
 INSERT INTO tracker_domains VALUES('datalogix','inextaction.net',NULL);
@@ -4456,6 +4463,13 @@ INSERT INTO tracker_domains VALUES('eyeota','eyeota.net',NULL);
 INSERT INTO tracker_domains VALUES('eyereturnmarketing','eyereturn.com',NULL);
 INSERT INTO tracker_domains VALUES('eyeview','eyeviewads.com',NULL);
 INSERT INTO tracker_domains VALUES('ezakus','ezakus.net',NULL);
+INSERT INTO tracker_domains VALUES('ezoic','ezoic.com',NULL);
+INSERT INTO tracker_domains VALUES('ezoic','ezoic.net',NULL);
+INSERT INTO tracker_domains VALUES('ezoic','ezodn.com',NULL);
+INSERT INTO tracker_domains VALUES('ezoic','ezojs.com',NULL);
+INSERT INTO tracker_domains VALUES('ezoic_analytics','ezoicanalytics.com',NULL);
+INSERT INTO tracker_domains VALUES('ezoic_bidsystem','bidsystem.ai',NULL);
+INSERT INTO tracker_domains VALUES('ezoic_cmp','gatekeeperconsent.com',NULL);
 INSERT INTO tracker_domains VALUES('f11-ads.com','f11-ads.com',NULL);
 INSERT INTO tracker_domains VALUES('facebook','facebook.com',NULL);
 INSERT INTO tracker_domains VALUES('facebook','facebook.net',NULL);
@@ -4774,6 +4788,7 @@ INSERT INTO tracker_domains VALUES('google','g.co',NULL);
 INSERT INTO tracker_domains VALUES('google_accounts','accounts.google.com',NULL);
 INSERT INTO tracker_domains VALUES('google_adservices','googleadservices.com',NULL);
 INSERT INTO tracker_domains VALUES('google_analytics','google-analytics.com',NULL);
+INSERT INTO tracker_domains VALUES('google_analytics','googleoptimize.com',NULL);
 INSERT INTO tracker_domains VALUES('google_analytics','region1.google-analytics.com',NULL);
 INSERT INTO tracker_domains VALUES('google_analytics','googleanalytics.com',NULL);
 INSERT INTO tracker_domains VALUES('google_appspot','appspot.com',NULL);
@@ -4797,7 +4812,6 @@ INSERT INTO tracker_domains VALUES('google_translate','translate.google.com',NUL
 INSERT INTO tracker_domains VALUES('google_travel_adds','googletraveladservices.com',NULL);
 INSERT INTO tracker_domains VALUES('google_trusted_stores','googlecommerce.com',NULL);
 INSERT INTO tracker_domains VALUES('google_users','googleusercontent.com',NULL);
-INSERT INTO tracker_domains VALUES('google_website_optimizer','googleoptimize.com',NULL);
 INSERT INTO tracker_domains VALUES('google_widgets','gmodules.com',NULL);
 INSERT INTO tracker_domains VALUES('googleapis.com','googleapis.com',NULL);
 INSERT INTO tracker_domains VALUES('googleapis.com','apis.google.com',NULL);
@@ -5229,6 +5243,9 @@ INSERT INTO tracker_domains VALUES('ketch','ketchcdn.com',NULL);
 INSERT INTO tracker_domains VALUES('ketch','global.ketchcdn.com',NULL);
 INSERT INTO tracker_domains VALUES('ketch','eu.ketchcdn.com',NULL);
 INSERT INTO tracker_domains VALUES('ketch','cdn.ketchjs.com',NULL);
+INSERT INTO tracker_domains VALUES('kettle_sdk','kogenta.com',NULL);
+INSERT INTO tracker_domains VALUES('kettle_sdk','pinch.services',NULL);
+INSERT INTO tracker_domains VALUES('kettle_sdk','kettleartifacts.blob.core.windows.net',NULL);
 INSERT INTO tracker_domains VALUES('keymetric','keymetric.net',NULL);
 INSERT INTO tracker_domains VALUES('keytiles','lb.keytiles.com',NULL);
 INSERT INTO tracker_domains VALUES('keywee','keywee.co',NULL);
@@ -5382,6 +5399,7 @@ INSERT INTO tracker_domains VALUES('ligatus','ligadx.com',NULL);
 INSERT INTO tracker_domains VALUES('ligatus','ligatus.com',NULL);
 INSERT INTO tracker_domains VALUES('ligatus','ligatus.de',NULL);
 INSERT INTO tracker_domains VALUES('ligatus','veeseo.com',NULL);
+INSERT INTO tracker_domains VALUES('lime_forms','lime-forms.com',NULL);
 INSERT INTO tracker_domains VALUES('limk','limk.com',NULL);
 INSERT INTO tracker_domains VALUES('line_apps','line-apps.com',NULL);
 INSERT INTO tracker_domains VALUES('line_apps','line-scdn.net',NULL);
@@ -6916,6 +6934,9 @@ INSERT INTO tracker_domains VALUES('stape','stape.at',NULL);
 INSERT INTO tracker_domains VALUES('stape','stape.be',NULL);
 INSERT INTO tracker_domains VALUES('stape','stape.de',NULL);
 INSERT INTO tracker_domains VALUES('startapp','startappservice.com',NULL);
+INSERT INTO tracker_domains VALUES('startapp','mobileadexchange.net',NULL);
+INSERT INTO tracker_domains VALUES('startapp','startappnetwork.com',NULL);
+INSERT INTO tracker_domains VALUES('startapp','startappexchange.com',NULL);
 INSERT INTO tracker_domains VALUES('stat24','hit.stat24.com',NULL);
 INSERT INTO tracker_domains VALUES('stat4u','adstat.4u.pl',NULL);
 INSERT INTO tracker_domains VALUES('stat4u','stat.4u.pl',NULL);
@@ -7751,6 +7772,7 @@ INSERT INTO tracker_domains VALUES('zoho','js.zohostatic.eu',NULL);
 INSERT INTO tracker_domains VALUES('zononi.com','zononi.com',NULL);
 INSERT INTO tracker_domains VALUES('zoominfo','zoominfo.com',NULL);
 INSERT INTO tracker_domains VALUES('zoominfo','clickagy.com',NULL);
+INSERT INTO tracker_domains VALUES('zoominfo','insent.ai',NULL);
 INSERT INTO tracker_domains VALUES('zopim','zopim.com',NULL);
 INSERT INTO tracker_domains VALUES('zowie','getzowie.com',NULL);
 INSERT INTO tracker_domains VALUES('zukxd6fkxqn.com','zukxd6fkxqn.com',NULL);
@@ -7832,7 +7854,7 @@ INSERT INTO trackers VALUES('acuity_ads','Acuity Ads',1,'http://www.acuityads.co
 INSERT INTO trackers VALUES('acxiom','Acxiom',1,'http://www.acxiom.com','acxiom','',NULL,NULL);
 INSERT INTO trackers VALUES('ad-blocker.org','ad-blocker.org',7,NULL,NULL,'',NULL,NULL);
 INSERT INTO trackers VALUES('ad-center','Ad-Center',9,NULL,'ad-center','',NULL,NULL);
-INSERT INTO trackers VALUES('ad-delivery.net','ad-delivery.net',7,NULL,NULL,'',NULL,NULL);
+INSERT INTO trackers VALUES('ad-delivery.net','ad-delivery.net',1,NULL,NULL,'',NULL,NULL);
 INSERT INTO trackers VALUES('ad-shield','Ad-Shield',1,'https://www.ad-shield.io/','ad-shield','',NULL,NULL);
 INSERT INTO trackers VALUES('ad-sys','Ad-Sys',1,'https://www.ad-sys.com/','ad-sys','',NULL,NULL);
 INSERT INTO trackers VALUES('ad.agio','Ad.agio',1,'https://neodatagroup.com/','neodata','',NULL,NULL);
@@ -8309,6 +8331,7 @@ INSERT INTO trackers VALUES('barilliance','Barilliance',1,'https://www.barillian
 INSERT INTO trackers VALUES('barometer','Barometer',4,'http://getbarometer.com/','barometer','',NULL,NULL);
 INSERT INTO trackers VALUES('basilic.io','basilic.io',9,'https://basilic.io/',NULL,'',NULL,NULL);
 INSERT INTO trackers VALUES('batanga_network','Batanga Network',1,'https://www.batanganetwork.com/','batanga_network','',NULL,NULL);
+INSERT INTO trackers VALUES('batch','Batch',4,'https://batch.com/','batch','',NULL,NULL);
 INSERT INTO trackers VALUES('batch_media','Batch Media',1,'http://batch.ba/','prosieben_sat1','',NULL,NULL);
 INSERT INTO trackers VALUES('bauer_media','Bauer Media',1,NULL,'bauer_media','',NULL,NULL);
 INSERT INTO trackers VALUES('baur.de','baur.de',7,NULL,NULL,'',NULL,NULL);
@@ -8755,6 +8778,7 @@ INSERT INTO trackers VALUES('datacoral','Datacoral',1,NULL,'datacoral','',NULL,N
 INSERT INTO trackers VALUES('datacrushers','Datacrushers',9,'https://www.datacrushers.com/','datacrushers','',NULL,NULL);
 INSERT INTO trackers VALUES('datadog','Datadog',11,'https://www.datadoghq.com','datadog','',NULL,NULL);
 INSERT INTO trackers VALUES('datadome','DataDome',9,'https://datadome.co/','datadome','',NULL,NULL);
+INSERT INTO trackers VALUES('datagrail','DataGrail CMP',3,'https://www.datagrail.io/platform/consent-management/','datagrail','',NULL,NULL);
 INSERT INTO trackers VALUES('datalicious_datacollector','Datalicious DataCollector',9,'http://www.datalicious.com/','datalicious','',NULL,NULL);
 INSERT INTO trackers VALUES('datalicious_supertag','Datalicious SuperTag',11,'http://www.datalicious.com/','datalicious','',NULL,NULL);
 INSERT INTO trackers VALUES('datalogix','Datalogix',1,'https://www.oracle.com/corporate/acquisitions/datalogix/','oracle','',NULL,NULL);
@@ -8767,7 +8791,7 @@ INSERT INTO trackers VALUES('dataxu','DataXu',1,'http://www.dataxu.com/','dataxu
 INSERT INTO trackers VALUES('datds.net','datds.net',5,NULL,NULL,'',NULL,NULL);
 INSERT INTO trackers VALUES('datonics','Datonics',1,'https://www.datonics.com/','almondnet','',NULL,NULL);
 INSERT INTO trackers VALUES('datran','Pulsepoint',1,'https://www.pulsepoint.com/','pulsepoint_ad_exchange','',NULL,NULL);
-INSERT INTO trackers VALUES('daum.net','Daum Search',4,'https://www.daum.net/','kakao','',NULL,'daum.net');
+INSERT INTO trackers VALUES('daum.net','Daum Search',4,'https://www.daum.net/','kakao','',NULL,NULL);
 INSERT INTO trackers VALUES('davebestdeals.com','davebestdeals.com',5,NULL,NULL,'',NULL,NULL);
 INSERT INTO trackers VALUES('dawandastatic.com','Dawanda CDN',7,'https://dawanda.com/',NULL,'',NULL,NULL);
 INSERT INTO trackers VALUES('dax','DAX',1,'https://global.com/dax/','global','',NULL,NULL);
@@ -8994,6 +9018,10 @@ INSERT INTO trackers VALUES('eyeota','Eyeota',1,'https://www.eyeota.com/','eyeot
 INSERT INTO trackers VALUES('eyereturnmarketing','Eyereturn Marketing',1,'https://eyereturnmarketing.com/','torstar_corp','',NULL,NULL);
 INSERT INTO trackers VALUES('eyeview','Eyeview',1,'http://www.eyeviewdigital.com/','eyeview','',NULL,NULL);
 INSERT INTO trackers VALUES('ezakus','Ezakus',1,'https://www.ezakus.com/','np6','',NULL,NULL);
+INSERT INTO trackers VALUES('ezoic','Ezoic',1,'https://www.ezoic.com/','ezoic','',NULL,NULL);
+INSERT INTO trackers VALUES('ezoic_analytics','Ezoic Analytics',1,'https://www.ezoic.com/big-data-analytics','ezoic','',NULL,NULL);
+INSERT INTO trackers VALUES('ezoic_bidsystem','Ezoic BidSystem',1,'https://bidsystem.ai/','ezoic','',NULL,NULL);
+INSERT INTO trackers VALUES('ezoic_cmp','Ezoic CMP (GateKeeper)',3,'https://gatekeeperconsent.com/','ezoic','',NULL,NULL);
 INSERT INTO trackers VALUES('f11-ads.com','Factor Eleven',1,NULL,NULL,'',NULL,NULL);
 INSERT INTO trackers VALUES('facebook','Facebook',1,'https://www.facebook.com','facebook','',NULL,NULL);
 INSERT INTO trackers VALUES('facebook_beacon','Facebook Beacon',10,'https://www.facebook.com/beacon/faq.php','facebook','',NULL,'facebook');
@@ -9535,6 +9563,7 @@ INSERT INTO trackers VALUES('kelkoo','Kelkoo',1,'http://www.kelkoo.com/','kelkoo
 INSERT INTO trackers VALUES('kendobrands','Kvd Vegan Beauty',9,'https://kvdveganbeauty.com/','kendobrands','',NULL,NULL);
 INSERT INTO trackers VALUES('kenshoo','Kenshoo',9,'http://www.kenshoo.com/','kenshoo','',NULL,NULL);
 INSERT INTO trackers VALUES('ketch','Ketch Kloud',3,'https://www.ketch.com','ketch','',NULL,NULL);
+INSERT INTO trackers VALUES('kettle_sdk','Kettle SDK',9,'https://developer.kogenta.com/docs/kettle/','kogenta','',NULL,NULL);
 INSERT INTO trackers VALUES('keymetric','KeyMetric',9,'http://keymetric.net/','keymetric','',NULL,NULL);
 INSERT INTO trackers VALUES('keytiles','Keytiles',9,NULL,'keytiles','',NULL,NULL);
 INSERT INTO trackers VALUES('keywee','Keywee',9,'https://keywee.co/','keywee','',NULL,NULL);
@@ -9615,6 +9644,7 @@ INSERT INTO trackers VALUES('licensebuttons.net','licensebuttons.net',6,'https:/
 INSERT INTO trackers VALUES('life_inside','Life Inside',4,'https://www.lifeinside.io','life_inside','',NULL,NULL);
 INSERT INTO trackers VALUES('lifestreet_media','LifeStreet Media',1,'http://lifestreetmedia.com/','lifestreet_media','',NULL,NULL);
 INSERT INTO trackers VALUES('ligatus','Ligatus',1,'http://www.ligatus.com/','outbrain','',NULL,NULL);
+INSERT INTO trackers VALUES('lime_forms','Lime Forms',4,'https://www.lime-technologies.com/en/products/lime-crm/features/web-forms/','lime_technologies','',NULL,NULL);
 INSERT INTO trackers VALUES('limk','Limk',1,NULL,'limk','',NULL,NULL);
 INSERT INTO trackers VALUES('line_apps','Line',9,'https://line.me/en-US/','line','',NULL,NULL);
 INSERT INTO trackers VALUES('linezing','LineZing',1,'http://www.linezing.com/','linezing','',NULL,NULL);
@@ -10714,7 +10744,7 @@ INSERT INTO trackers VALUES('stackpathdns.com','StackPath',6,'https://www.stackp
 INSERT INTO trackers VALUES('stailamedia_com','stailamedia.com',1,'https://stailamedia.com/',NULL,'',NULL,NULL);
 INSERT INTO trackers VALUES('stalluva.pro','stalluva.pro',7,NULL,NULL,'',NULL,NULL);
 INSERT INTO trackers VALUES('stape','Stape',6,'https://www.stape.io','stape','',NULL,NULL);
-INSERT INTO trackers VALUES('startapp','StartApp',1,'https://www.startapp.com/',NULL,'',NULL,NULL);
+INSERT INTO trackers VALUES('startapp','Start.io',1,'https://www.start.io/','start_io','',NULL,NULL);
 INSERT INTO trackers VALUES('stat24','Stat24',9,'http://www.stat24.com/en/','stat24','',NULL,NULL);
 INSERT INTO trackers VALUES('stat4u','stat4u',9,'http://stat.4u.pl/','stat4u','',NULL,NULL);
 INSERT INTO trackers VALUES('statcounter','Statcounter',9,'https://www.statcounter.com/','statcounter','',NULL,NULL);
