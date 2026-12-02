@@ -1,4 +1,20 @@
 -- Generated from https://github.com/ghostery/trackerdb/releases/download/202611302205/trackerdb.db
+--
+-- SPDX-FileCopyrightText: 2017 Ghostery GmbH
+-- SPDX-License-Identifier: CC-BY-NC-SA-4.0
+--
+-- Snapshot of the Ghostery Tracker Database (https://github.com/ghostery/trackerdb).
+-- The content is unmodified: the SQLite database of the release named above
+-- was only converted to SQL text ("sqlite3 .dump").
+--
+-- Copyright 2017 Ghostery GmbH.
+-- Licensed under the CC-BY-NC-SA-4.0 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+-- Distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.
+-- The full notice is in "trackerdb.sql.license" (next to this file) and in
+-- https://github.com/ghostery/trackerdb/blob/main/LICENSE
+--
+-- The MIT and CC BY 4.0 licenses of the whotracks.me repository do not apply to this file.
+-- For commercial use, contact support@ghostery.com.
 PRAGMA foreign_keys=OFF;
 BEGIN TRANSACTION;
 CREATE TABLE categories(

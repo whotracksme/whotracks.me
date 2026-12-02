@@ -2,7 +2,7 @@
 
 The data for the whotracks.me site is provided here as JSON files, with a SQL database containing tracker information. This document describes the format of the data provided in the `assets` directory.
 
-> Note: Beside the monthly data dump, there is also a separate project for the meta data. It is an open source project called [TrackerDB](https://github.com/ghostery/trackerdb).
+> Note: Beside the monthly data dump, there is also a separate project for the meta data, called [TrackerDB](https://github.com/ghostery/trackerdb) (licensed separately — see the "Tracker database" section below).
 
 ## How to get the data
 
@@ -45,6 +45,8 @@ aws s3 sync --no-sign-request s3://data.whotracks.me/ .
 ## Tracker database
 
 Generally, it is recommend to get the Tracker database directly from the upstream project: https://github.com/ghostery/trackerdb
+
+> License note: the `assets/trackerdb.sql` snapshot is an unmodified copy of a [TrackerDB](https://github.com/ghostery/trackerdb) release. It is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), the license of TrackerDB — not under this repository's MIT / CC BY 4.0 licenses. The same applies to copies and exports of it (for example, `trackerdb.json` in the website build). The full notice is in `assets/trackerdb.sql.license`. For commercial use, contact support@ghostery.com.
 
 For consistency, a snapshot of the tracker database used to generate the monthly data set is also provided in the `assets/trackerdb.sql` file. This is a dump of a SQLite3 database containing the following tables:
 

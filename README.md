@@ -24,7 +24,7 @@
   <a href="https://www.ghostery.com" target="_blank" rel="noopener noreferrer">
     <img alt="powered by Ghostery" src="https://img.shields.io/badge/ghostery-powered-blue?logo=ghostery&style=flat-square">
   </a>
-  <a href="https://github.com/cliqz-oss/adblocker/blob/master/LICENSE">
+  <a href="#license">
     <img alt="License Badge" src="https://img.shields.io/github/license/ghostery/whotracks.me?style=flat-square"></a>
 </p>
 
@@ -35,7 +35,9 @@ Each month, we release a new version of the web site. The data from the last mon
 The raw data, from which the graphs have been computed, is also available as an open data set (updated every month). You can also
 download historical data. More information on the raw data can be found [here](whotracksme/data/Readme.md).
 
-WhoTracks.me also builts heavily on another open source project called [TrackerDB](https://github.com/ghostery/trackerdb);
+WhoTracks.me also builds heavily on another project called [TrackerDB](https://github.com/ghostery/trackerdb),
+which is published under the non-commercial [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+license (see [License](#license) below);
 all meta data (e.g. company descriptions) is maintained there.
 
 # Using the data
@@ -95,7 +97,20 @@ corrections to their data.
 
 # License
 
-The content of this project itself is licensed under the [Creative
-Commons Attribution 4.0 license](https://creativecommons.org/licenses/by/4.0/), and the underlying source code used
-to generate and display that content is licensed under the [MIT
-license](https://github.com/ghostery/whotracks.me/blob/master/LICENSE.md).
+- **Source code**: licensed under the [MIT license](LICENSE.md).
+- **Content and data of WhoTracks.me itself** (for example, the monthly statistics, the texts and the charts):
+  licensed under the [Creative Commons Attribution 4.0 license](https://creativecommons.org/licenses/by/4.0/).
+- **TrackerDB material**: licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/),
+  the license of its source, [Ghostery TrackerDB](https://github.com/ghostery/trackerdb)
+  (Copyright 2017 Ghostery GmbH). The licenses above do not apply to it.
+  For commercial use, contact support@ghostery.com. TrackerDB material is:
+  - the snapshot [`whotracksme/data/assets/trackerdb.sql`](whotracksme/data/assets/trackerdb.sql),
+    an unmodified copy of a TrackerDB release
+    (see [`trackerdb.sql.license`](whotracksme/data/assets/trackerdb.sql.license) for the full notice);
+  - every copy or export of that snapshot that this project generates, in any format
+    (for example, `data/trackerdb.json` in the website build).
+
+The snapshot has been generated from TrackerDB releases since June 2023, and TrackerDB has been
+published under CC BY-NC-SA 4.0 from its start. Earlier revisions of the file predate TrackerDB.
+The monthly data sets remain under CC BY 4.0; they refer to trackers and organizations by their
+TrackerDB identifiers.

@@ -7,7 +7,7 @@ Whotracks.me website development tool.
 
 Usage:
     whotracksme website [serve]
-    whotracksme db (create|dump|check_urls|json)
+    whotracksme db (create|check_urls|json)
     whotracksme -h | --help
 
 Options:
@@ -17,8 +17,6 @@ Options:
 
 
 from pathlib import Path
-import os
-import sqlite3
 import json
 
 import docopt
@@ -58,13 +56,6 @@ def main():
     elif args.db:
         if args.create:
             load_tracker_db(loc='tracker.db')
-        elif args.dump:
-            # TODO: Replace this with `pathlib`
-            tracker_db_path = os.path.join(os.path.dirname(__file__), 'data', 'assets', 'trackerdb.sql')
-            conn = sqlite3.connect('tracker.db')
-            with open(tracker_db_path, 'w') as fp:
-                for line in conn.iterdump():
-                    fp.write('%s\n' % line)
         elif args.check_urls:
             needqa = Path('needqa')
             if not needqa.exists():

@@ -1,0 +1,36 @@
+SPDX-FileCopyrightText: 2017 Ghostery GmbH
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
+trackerdb.sql is a snapshot of the Ghostery Tracker Database ("TrackerDB"),
+https://github.com/ghostery/trackerdb. The first line of the file names the
+TrackerDB release that it was generated from. The content is unmodified: the
+SQLite database of that release was only converted to SQL text
+("sqlite3 .dump").
+
+The snapshot stays under the license of TrackerDB. The MIT and CC BY 4.0
+licenses that apply to the rest of the whotracks.me repository (see the
+"License" section of README.md) do not apply to it. The same holds for copies
+and exports of the snapshot that this project generates, for example the
+"data/trackerdb.json" file of the website build.
+
+For commercial use, contact support@ghostery.com.
+
+The notice between the two lines below is the LICENSE file of TrackerDB,
+reproduced verbatim from https://github.com/ghostery/trackerdb/blob/main/LICENSE
+
+------------------------------------------------------------------------------
+This license does not apply to any Ghostery logos or marks that may be contained
+in this repo.
+
+Copyright 2017 Ghostery GmbH.
+
+Licensed under the CC-BY-NC-SA-4.0 license, (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
+------------------------------------------------------------------------------
