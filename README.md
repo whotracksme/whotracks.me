@@ -25,7 +25,11 @@
     <img alt="powered by Ghostery" src="https://img.shields.io/badge/ghostery-powered-blue?logo=ghostery&style=flat-square">
   </a>
   <a href="#license">
-    <img alt="License Badge" src="https://img.shields.io/github/license/ghostery/whotracks.me?style=flat-square"></a>
+    <img alt="License of the source code: MIT" src="https://img.shields.io/badge/source_code-MIT-green?style=flat-square"></a>
+  <a href="#license">
+    <img alt="License of the WhoTracks.me content and data: CC BY 4.0" src="https://img.shields.io/badge/WhoTracks.me_content_and_data-CC_BY_4.0-green?style=flat-square"></a>
+  <a href="#license">
+    <img alt="License of the TrackerDB material: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/TrackerDB_material-CC_BY--NC--SA_4.0-orange?style=flat-square"></a>
 </p>
 
 # Downloading the data
@@ -103,7 +107,8 @@ corrections to their data.
 - **TrackerDB material**: licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/),
   the license of its source, [Ghostery TrackerDB](https://github.com/ghostery/trackerdb)
   (Copyright 2017 Ghostery GmbH). The licenses above do not apply to it.
-  For commercial use, contact support@ghostery.com. TrackerDB material is:
+  For commercial use, contact support@ghostery.com. See also [`LICENSE-TRACKERDB.md`](LICENSE-TRACKERDB.md).
+  TrackerDB material is:
   - the snapshot [`whotracksme/data/assets/trackerdb.sql`](whotracksme/data/assets/trackerdb.sql),
     an unmodified copy of a TrackerDB release
     (see [`trackerdb.sql.license`](whotracksme/data/assets/trackerdb.sql.license) for the full notice);
